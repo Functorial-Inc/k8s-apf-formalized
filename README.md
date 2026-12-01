@@ -336,4 +336,4 @@ The model leaves out virtual time, the round-robin index, the concurrency limit,
 
 This repository uses the Apache License 2.0 (see [`LICENSE`](LICENSE)). The patches under `go/patches/` modify Kubernetes source code, which also uses the Apache License 2.0.
 
-Made by [Functorial](https://functorial.inc). Our [principles](https://functorial.inc/principles): make the claim inspectable, state the conditions and the scope, own the meaning.
+Made by [Functorial](https://functorial.inc). Our [principles](https://functorial.inc/principles): own the meaning, make the claim inspectable, state the conditions and the scope.
